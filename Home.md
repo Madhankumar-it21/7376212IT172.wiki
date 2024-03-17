@@ -9,4 +9,7 @@ Welcome to the 7376212IT172 wiki!
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/e59ec36a-e00e-4a2d-ad73-be1daf7f1122)
 5)Dowload,Install and Create Docker repository
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/7027015e-a158-49b5-a8d9-1a10023ccff4)
- 
+6)run the name show in postman
+![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/41ed34c4-3913-4d44-9f78-9bfe3a26306f)
+7)run the roll no and show in browser
+![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/9149a8cd-f004-4803-845a-4319ea7f7a51)
