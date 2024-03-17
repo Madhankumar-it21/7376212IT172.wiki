@@ -55,3 +55,8 @@ Welcome to the 7376212IT172 wiki!
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/cd220034-27ef-46f7-9fac-b20dff627033)
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/63f378cb-4f37-4c01-823c-a7ce601edd8a)
+
+# 15)Pushing the file in to github
+![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/311558a6-a20b-450a-9b7a-27e59d0e5c13)
+
+
