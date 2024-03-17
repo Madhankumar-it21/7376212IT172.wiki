@@ -27,27 +27,31 @@ Welcome to the 7376212IT172 wiki!
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/9149a8cd-f004-4803-845a-4319ea7f7a51)
 
-# 8)build a docker name it with roll no
+# 8) create a docker file
+![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/8aeef04d-88f3-4081-bd83-657e6aee60e9)
+
+
+# 9)build a docker name it with roll no
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/2903f712-9db4-431b-9b2e-fe8d110733a4)
 
-# 9)check the images size
+# 10)check the images size
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/695b0174-da07-4555-8a6e-969a2dde42da)
 
-# 10)build docker multistage
+# 11)build docker multistage
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/eba1ab2f-9037-4aeb-a293-66593f94db05)
 
-# 11)now check the images size now it'll be reduced
+# 12)now check the images size now it'll be reduced
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/13a3c39b-d923-4c96-9b82-b3831ae8c4a5)
 
-# 12)Then login into docker
+# 13)Then login into docker
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/890d0792-1fc1-42b3-ab56-4ef433ab3fe0)
 
-# 13)push in to docker username/name
+# 14)push in to docker username/name
 
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/cd220034-27ef-46f7-9fac-b20dff627033)
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/63f378cb-4f37-4c01-823c-a7ce601edd8a)
