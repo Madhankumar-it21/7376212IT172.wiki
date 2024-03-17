@@ -59,4 +59,5 @@ Welcome to the 7376212IT172 wiki!
 # 15)Pushing the file in to github
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/311558a6-a20b-450a-9b7a-27e59d0e5c13)
 
+![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/34bd72f7-1f02-43a9-a1cb-afcf6b7f9db2)
 
