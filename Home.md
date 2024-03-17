@@ -24,9 +24,11 @@ Welcome to the 7376212IT172 wiki!
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/2903f712-9db4-431b-9b2e-fe8d110733a4)
 
 9)check the images size
+
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/695b0174-da07-4555-8a6e-969a2dde42da)
 
 10)build docker multistage
+
 ![image](https://github.com/Madhankumar-it21/7376212IT172/assets/95203280/eba1ab2f-9037-4aeb-a293-66593f94db05)
 
 11)now check the imaages size now it'll be reduced
